@@ -120,3 +120,6 @@ footer{
 .coleccionismo main ol{
     margin: 10px 100px;
 }
+ul>li{
+    text-align: justify;
+}
